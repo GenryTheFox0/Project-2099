@@ -1,103 +1,91 @@
-<p align="center"><img src="assets/android/logo.png" width="720" alt="Project 2099: Edge of Time - Android Edition"></p>
+<p align="center"><img src="assets/android/logo.png" width="680" alt="Project 2099 · Android Edition"></p>
 
-# Project 2099 — Android
+# Android Beta 2 • Публичный тест
 
-**Русский** · [English](#english) · [← Project 2099 для ПК](README.md)
+**[Скачать APK · Download for Android](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/Project2099-Android-Beta2.apk)** · [English](#english) · [Что изменилось](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.2) · [SHA-256](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/SHA256SUMS.txt)
 
-> Без цензуры: я, блять, это сделал. Spider-Man: Edge of Time с Xbox 360 теперь на телефоне — **не эмулятор**, а родной порт: игра перекомпилирована под ARM и рисует через Vulkan. Тот же Project 2099, что на ПК: русская версия, ремастер, кровь, новые костюмы, достижения — только в кармане, сука.
->
-> Это **первая бета**. Проверена на POCO X7 Pro (Dimensity 8400, Mali-G720, 8 ГБ). На других телефонах может и выебываться — пишите, разберёмся.
+Теперь Spider-Man: Edge of Time можно поставить **целиком с телефона**. Тебе нужны APK и собственная копия игры для Xbox 360. Запускать Windows, Winlator и установщик для ПК не придётся.
 
-Связь — [Telegram](https://t.me/teamgenrythefox) и [Discord](https://discord.gg/2Yy45gJap3).
+## Поддержать Project 2099
 
-<p align="center">
-  <img src="assets/android/screen1.jpg" width="49%" alt="Главное меню">
-  <img src="assets/android/screen2.jpg" width="49%" alt="Экранные кнопки">
-</p>
-<p align="center"><img src="assets/android/screen3.jpg" width="98%" alt="Алхимакс"></p>
+**[Boosty](https://boosty.to/genrythefox) · [DonationAlerts](https://www.donationalerts.com/r/genrythefoxmax) · [DonatePay](https://donatepay.ru/don/1411886) · [Patreon](https://www.patreon.com/cw/GenryTheFox)**
 
-## Что нужно
+Игра и обновления порта бесплатны. Ссылки открывают выбранный сервис. В лаунчере те же четыре кнопки на главном экране.
 
-- Android 11 или новее, 64-битный процессор (arm64), Vulkan 1.3.
-- 8 ГБ оперативки — рекомендую; на 6 ГБ пойдёт, но тяжёлые места будут подтормаживать.
-- Своя копия игры (Xbox 360): ISO, ZIP, GOD или распакованная папка. Файлов игры здесь нет и не будет.
-- Место на телефоне: ~6 ГБ на одно издание (русское или оригинал), ~12 ГБ на оба; 4K-ремастер при установке ужимается под телефон.
+![Главная страница на POCO X7 Pro](assets/android/beta2/launcher.png)
 
-## Как поставить
+*На снимке тестовый профиль. В APK нет чужих сохранений и открытых достижений.*
 
-1. Скачай **Project2099-Android-Beta1.apk** из [релизов](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.1) и установи.
-2. На ПК поставь игру установщиком **[Беты 5](https://github.com/GenryTheFox0/Project-2099/releases/tag/v2.0.0-beta.5)** (`Project2099-Beta5-Setup.exe`) из своего образа — так же, как для ПК-версии. 4K-ремастер можно ставить: на телефоне он сам ужмётся.
-3. Скопируй из папки игры на ПК папки **Data** и **Mods** на телефон (например, в «Загрузки/Project2099»).
-4. Открой Project 2099 на телефоне → **УСТАНОВИТЬ ИГРУ** → **ВЫБРАТЬ ПАПКУ** → укажи эту папку. Всё встанет само, потом копию можно удалить.
+## Как установить
 
-Можно и без шага 4: скопируй Data и Mods сразу в `Android/data/org.genry.project2099/files/Project2099`.
+1. Установи [**Project2099-Android-Beta2.apk**](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/Project2099-Android-Beta2.apk). На телефоне появится **P2099 Beta 2**.
+2. Нажми **«Установить игру»**. Если одна версия уже есть, пункт установки доступен в разделе «О порте».
+3. Выбери **«Русское»** или **«Оригинал»** для импорта диска. Для готовой установки с ПК приложение определит издание по папке.
+4. Выбери источник по таблице ниже. Оставь приложение открытым, пока оно проверяет и собирает данные. Обрати внимание на свободное место перед установкой.
+5. Нажми **«Играть»**. При первом запуске подготовка графики может занять время.
 
-## Что внутри
+| Что у тебя есть | Куда нажать |
+| --- | --- |
+| ISO или XISO Xbox 360 | «Файл» → выбери образ |
+| ZIP с одной игрой или одним ISO | «Файл» → выбери ZIP. Потребуется дополнительное место для распаковки |
+| Распакованная игра | «Папка» → выбери каталог с `Default.xex` и `Data` |
+| Games on Demand, он же GoD | «Папка» → выбери папку с `00007000` или папку, где файл контейнера лежит рядом с одноимённой папкой `.data` |
+| Уже установленная ПК Beta 5 | «Папка» → выбери папку, где лежат `Data` и `Mods`. Можно выбрать и отдельное издание |
+| Архив 7z или RAR | Сначала распакуй на телефоне. Затем выбери получившийся ISO или папку |
+| Только `Setup.exe`, `Payload.zip` или `Default.xexp` | Нужна собственная копия игры. Это установочные файлы и обновления |
 
-- Лаунчер как на ПК: вступительный фильм с озвучкой, временной портал, 6 языков, русская версия или оригинал на 5 языках.
-- Экранные кнопки в стиле EOT (стрелки — ходьба, подписи действий); геймпады по Bluetooth и USB работают сразу, кнопки прячутся.
-- Все окна Project 2099: настройки (с вкладкой «ТЕЛЕФОН»), достижения, VIP-коды, подтверждения — под палец и геймпад, без клавомышиного говна, пока клаву не подключишь.
-- 4K-ремастер персонажей и костюмов (под телефон — до 1024), облики Питера и Мигеля, кровь и урон, 9 новых костюмов, моды.
-- Под телефон: ограничение FPS 30/40/60/120, подсказки процессору (ADPF), сборка шейдеров в фоне, экономия батареи.
+Используй отдельную папку внутри «Загрузок», если Android не разрешает выбрать сам каталог «Загрузки». Разреши доступ именно к игровой папке. Открывать скрытый каталог Android/data через файловый менеджер не требуется.
 
-## Известные косяки беты
+## Что нужно и что сохраняется
 
-- Первые запуски уровней подтормаживают — телефон собирает шейдеры, потом запоминает.
-- В самых тяжёлых местах (лазеры, переходы) FPS может проседать — особенно на 6 ГБ памяти и при нагреве на зарядке.
-- Проверено только на Mali (MediaTek). Adreno (Snapdragon) не проверял — отпишитесь, как идёт.
+- **Android 11 или новее**, ARM64 и подходящий драйвер Vulkan 1.3. Рекомендуется 8 ГБ оперативной памяти. Работа на всех моделях телефонов не проверена.
+- APK весит около **922 МБ**. Для одного издания оставь дополнительно хотя бы **8 ГБ** сверх исходной копии и места под APK. Для ZIP с образом понадобится место и под временные файлы. Установка обоих изданий занимает больше.
+- Beta 2 ставится **рядом с Beta 1**. У приложений разные папки. Прогресс автоматически между ними не копируется. Оставь старую версию и данные на месте до проверки новой.
+- Костюм «Нет пути домой» входит в набор при установке из образа. В готовой установке с ПК перенеси также `Mods`, если хочешь сохранить свои модификации.
+- Для графики начни с **«Авто» и 30 кадров/с**. Если устройство греется, попробуй 540p и экономию батареи. При белом экране или артефактах попробуй безопасный режим и перезапусти игру.
 
-## Авторы
+## Результаты теста и известные проблемы
 
-- Project 2099 и порт на Андроид — **GenryTheFox**.
-- Движок reeot — **Graine25**: [EdgeOfTimeRecomp](https://github.com/goliathret/EdgeOfTimeRecomp). На нём держится всё.
-- Лицензии всех компонентов — в папке [licenses/android](licenses/android).
+На POCO X7 Pro с Mali-G720 проверили запуск русской версии, контроллер на экране и бой. На коротком участке боя при 540p и лимите 30 экран показывал около 30 кадров/с. Переходы между сценами могут сопровождаться рывками. На старте замечена краткая Т-поза.
 
-Игра принадлежит Activision и Marvel. Это неофициальный фанатский проект; нужна своя копия игры.
+На том же телефоне запустили установочный код APK с исходным GoD из 33 частей. Подготовка оригинального издания заняла **109 секунд**, все **322 файла** совпали с ПК. Это проверка сборки данных на телефоне. Все варианты системного диалога выбора папки на устройствах разных производителей ещё предстоит проверить.
 
----
+Добавлены исправления форматов моделей для Adreno и обработки пересвета для белых сцен. Физических тестов на Snapdragon 4 Gen 1, Adreno 830/840 и Exynos 2600 пока нет. Если тестируешь, напиши модель, версию Android, издание, настройки и место ошибки. Скриншот очень поможет. Сохранения и игровые архивы отправлять не нужно.
+
+[Сообщить об ошибке](https://github.com/GenryTheFox0/Project-2099/issues/new) · [Discord](https://discord.gg/2Yy45gJap3) · [Telegram](https://t.me/teamgenrythefox)
 
 ## English
 
-> No censorship: I fucking did it. Spider-Man: Edge of Time from the Xbox 360 now runs on a phone — **not an emulator**, a native port: the game is recompiled for ARM and draws through Vulkan. The same Project 2099 as on PC: the Russian edition, the remaster, blood, new suits, achievements — just in your pocket.
->
-> This is the **first beta**. Tested on a POCO X7 Pro (Dimensity 8400, Mali-G720, 8 GB). Other phones may act up — report it and we'll sort it out.
+**[Download the Android Beta 2 APK](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/Project2099-Android-Beta2.apk)** · [All changes](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.2) · [SHA-256](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/SHA256SUMS.txt)
 
-Contact — [Telegram](https://t.me/teamgenrythefox) and [Discord](https://discord.gg/2Yy45gJap3).
+Install **Spider-Man: Edge of Time** on your phone with the APK and your own supported Xbox 360 game. The conversion tools run on Android. You can leave the Windows installer and Winlator out of the process.
 
-### Requirements
+![A gameplay test on POCO X7 Pro](assets/android/beta2/gameplay.png)
 
-- Android 11 or newer, a 64-bit (arm64) CPU, Vulkan 1.3.
-- 8 GB of RAM recommended; 6 GB works, but heavy scenes will stutter.
-- Your own copy of the game (Xbox 360): ISO, ZIP, GOD or an extracted folder. No game files are here and never will be.
-- Free space: ~6 GB per edition (Russian or Original), ~12 GB for both; the 4K remaster is cut to the phone's size on install.
+### Installation
 
-### How to install
+1. Install the APK and open **P2099 Beta 2**. It installs alongside Beta 1 with separate storage. Keep your older app and its saves. Progress does not transfer automatically.
+2. Tap **Install the game**. If an edition is already there, use the installation option under About.
+3. Pick **Original** or **Russian** for a fresh Xbox 360 import. A prepared PC folder keeps its own edition.
+4. Select **File** for ISO, XISO or a ZIP containing one game or one image. Extract 7z and RAR archives first.
+5. Select **Folder** for an extracted game containing `Default.xex` and `Data`, the parent of a GoD container and its `.data` directory, or the PC Beta 5 folder containing `Data` and `Mods`.
+6. Keep the app open during preparation. Tap **Play** when ready. First-time shader work may take a little longer.
 
-1. Download **Project2099-Android-Beta1.apk** from the [releases](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.1) and install it.
-2. On a PC, install the game with the **[Beta 5](https://github.com/GenryTheFox0/Project-2099/releases/tag/v2.0.0-beta.5)** installer (`Project2099-Beta5-Setup.exe`) from your own dump — the same as for the PC version. The 4K remaster is fine: the phone cuts it down itself.
-3. Copy the **Data** and **Mods** folders from the game's folder on the PC to the phone (for example to Downloads/Project2099).
-4. Open Project 2099 on the phone → **INSTALL THE GAME** → **PICK THE FOLDER** → choose that folder. It installs itself; the copy can be deleted afterwards.
+If the Android file picker blocks the Downloads root, use a subfolder inside Downloads. You do not need access to the hidden Android/data folder. An installer, payload or title update on its own cannot supply the game.
 
-Or skip step 4: copy Data and Mods straight into `Android/data/org.genry.project2099/files/Project2099`.
+### What to expect
 
-### What's inside
+- Android 11+, ARM64 and a compatible Vulkan 1.3 driver. We recommend 8 GB RAM. Allow at least 8 GB free for one edition besides the source and APK. A ZIP needs more space to unpack.
+- The APK is about 922 MB. Both editions can live on the same device. The prepared PC import can retain your existing mod choices.
+- Start with **Auto** and 30 FPS. Try 540p and Battery saver to reduce load. If the scene is white, try Safe Render and restart the game.
+- The POCO X7 Pro test covered Russian gameplay and on-screen controls. Short combat samples at 540p were around 30 FPS with a 30 FPS cap. A 33-part GoD conversion on the phone took 109 seconds. All 322 original-edition files matched the PC reference.
+- Known issues include a brief T-pose on startup and hitches during transitions. The Adreno fixes still need device tests. The Android file picker can vary by manufacturer.
+- Please include device, GPU, Android version, edition, location and settings in a [bug report](https://github.com/GenryTheFox0/Project-2099/issues/new). Screenshots are welcome. Keep saves and game data private.
 
-- A launcher like the PC one: the intro film with its voice-over, the time portal, 6 languages, the Russian edition or the Original in 5 languages.
-- On-screen buttons in the EOT style (arrows to walk, labelled actions); Bluetooth and USB gamepads work right away and hide the buttons.
-- Every Project 2099 window: settings (with a PHONE tab), achievements, VIP codes, confirmations — made for a finger and a gamepad, with no keyboard-and-mouse crap until you plug a keyboard in.
-- The 4K remaster of characters and suits (up to 1024 on a phone), Peter's and Miguel's looks, blood and damage, 9 new suits, mods.
-- For phones: a 30/40/60/120 FPS cap, CPU performance hints (ADPF), background shader builds, a battery saver.
+### Support Project 2099
 
-### Known beta issues
+**[Boosty](https://boosty.to/genrythefox) · [DonationAlerts](https://www.donationalerts.com/r/genrythefoxmax) · [DonatePay](https://donatepay.ru/don/1411886) · [Patreon](https://www.patreon.com/cw/GenryTheFox)**
 
-- The first runs of a level stutter — the phone builds its shaders, then remembers them.
-- The heaviest scenes (lasers, transitions) can drop frames — especially with 6 GB of RAM and a hot phone on the charger.
-- Tested on Mali (MediaTek) only. Adreno (Snapdragon) is untested — tell us how it goes.
+The port and updates are free. Donations are optional and unlock no extra features.
 
-### Credits
-
-- Project 2099 and the Android port — **GenryTheFox**.
-- The reeot engine — **Graine25**: [EdgeOfTimeRecomp](https://github.com/goliathret/EdgeOfTimeRecomp). Everything stands on it.
-- The licenses of every component are in the [licenses/android](licenses/android) folder.
-
-The game belongs to Activision and Marvel. This is an unofficial fan project; you need your own copy of the game.
+**Credits** · Project 2099 and Android port by **GenryTheFox**. Based on [EdgeOfTimeRecomp](https://github.com/goliathret/EdgeOfTimeRecomp) by Graine25, with ReXGlue, SDL, PKZLib and zlib. [Component notices](licenses/android). Unofficial fan project. The original game belongs to Activision and Marvel.

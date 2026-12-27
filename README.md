@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/GenryTheFox0/Project-2099/releases/tag/v2.0.0-beta.5">Beta 5 download</a> ·
-  <a href="ANDROID.md">📱 Android</a> ·
+  <a href="ANDROID.md">📱 Android Beta 2</a> ·
   <a href="#installation">Installation</a> ·
   <a href="INSTALLATION.md">Six-language guides</a> ·
   <a href="#known-issues">Known issues</a> ·
@@ -39,24 +39,28 @@
 
 ### Поддержать разработку
 
-Project 2099 остаётся бесплатным. Добровольная поддержка проекта доступна прямо в `Launcher.exe`: на главном экране и в разделе «Проект». Платёжные ссылки намеренно не дублируются в описании репозитория. Лаунчер только открывает выбранный сервис, не принимает платёжные данные и ничего не разблокирует за донат.
+Project 2099 остаётся бесплатным. Поддержка добровольная. Ссылки открывают выбранный сервис. Весь порт доступен без доната.
+
+**[Boosty](https://boosty.to/genrythefox) · [DonationAlerts](https://www.donationalerts.com/r/genrythefoxmax) · [DonatePay](https://donatepay.ru/don/1411886) · [Patreon](https://www.patreon.com/cw/GenryTheFox)**
 
 Новости: **[Telegram](https://t.me/teamgenrythefox)** · обсуждение и баг-репорты: **[Discord](https://discord.gg/2Yy45gJap3)**.
 
-## 📱 Android
+## 📱 Android Beta 2 • Open testing
 
-<p align="center"><img src="assets/android/logo.png" width="560" alt="Project 2099 — Android Edition"></p>
+**[Скачать для Android · Download APK](https://github.com/GenryTheFox0/Project-2099/releases/download/android-v1.0.0-beta.2/Project2099-Android-Beta2.apk)** · **[Установка / Install guide](ANDROID.md)** · **[Все изменения / Release notes](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.2)**
 
-Spider-Man: Edge of Time с Xbox 360 на телефоне — **не эмулятор**, а родной порт: игра перекомпилирована под ARM и рисует через Vulkan. Русская версия, ремастер, кровь, новые костюмы, достижения, экранные кнопки и геймпады. Первая бета, проверена на POCO X7 Pro.
+**Игра устанавливается прямо на телефоне.** Выбери свою копию Spider-Man: Edge of Time для Xbox 360. Подходят ISO, XISO, ZIP, GoD и папка с игрой. Выбери русское издание или оригинал. Компьютер и Winlator больше не нужны.
 
-*The same Project 2099 on Android: a native ARM recompilation on Vulkan, not an emulator — the Russian edition, the remaster, blood, new suits, achievements, on-screen buttons and gamepads. First beta, tested on a POCO X7 Pro.*
+**Install the game on your phone.** Choose your Xbox 360 copy as an ISO, XISO, ZIP, Games on Demand folder or extracted game. Pick the original or Russian edition. The Android app prepares the files locally.
 
 <p align="center">
-  <img src="assets/android/screen1.jpg" width="49%" alt="Android — main menu">
-  <img src="assets/android/screen2.jpg" width="49%" alt="Android — on-screen buttons">
+  <img src="assets/android/beta2/launcher.png" width="49%" alt="Project 2099 Android Beta 2 home page">
+  <img src="assets/android/beta2/gameplay.png" width="49%" alt="On-screen controls and combat on POCO X7 Pro">
 </p>
 
-**[Установка и подробности / Install and details → ANDROID.md](ANDROID.md)** · **[APK — Android Beta 1](https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.1)**
+Tested on **POCO X7 Pro**. Android 11+, ARM64 and a compatible Vulkan 1.3 driver are required. Snapdragon and Exynos testers are welcome. **Beta 2 installs alongside Beta 1** with separate saves. Краткая Т-поза в начале и рывки при загрузке сцен ещё возможны.
+
+[Discord](https://discord.gg/2Yy45gJap3) · [Telegram](https://t.me/teamgenrythefox) · [Сообщить об ошибке / Report an issue](https://github.com/GenryTheFox0/Project-2099/issues/new)
 
 ## What this is
 
@@ -307,7 +311,9 @@ The GPL covers the code I have the right to license. It does not magically turn 
 
 ## Support development
 
-Project 2099 is free. Voluntary support options are available directly inside `Launcher.exe`, both on its home screen and on the Project page. Payment links are intentionally not duplicated in the repository description. The launcher only opens the selected service and never handles payment details. A donation unlocks nothing in the game and is not required for public updates.
+Project 2099 is free. The same optional support links appear on the home screen and in the project menu. Every feature is available without a donation.
+
+**[Boosty](https://boosty.to/genrythefox) · [DonationAlerts](https://www.donationalerts.com/r/genrythefoxmax) · [DonatePay](https://donatepay.ru/don/1411886) · [Patreon](https://www.patreon.com/cw/GenryTheFox)**
 
 ## Telegram — Склад Генри
 
